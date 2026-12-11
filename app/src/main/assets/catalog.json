@@ -1,0 +1,823 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "id": "seven",
+   "nameFa": "ستارهٔ شمارهٔ ۷",
+   "nameEn": "Number 7",
+   "cover": "seven_1"
+  },
+  {
+   "id": "ten",
+   "nameFa": "جادوی شمارهٔ ۱۰",
+   "nameEn": "Magic 10",
+   "cover": "ten_1"
+  },
+  {
+   "id": "royal",
+   "nameFa": "سفید سلطنتی",
+   "nameEn": "Royal White",
+   "cover": "royal_1"
+  },
+  {
+   "id": "football",
+   "nameFa": "فوتبال",
+   "nameEn": "Football",
+   "cover": "football_1"
+  },
+  {
+   "id": "clubs",
+   "nameFa": "باشگاه‌های فوتبال",
+   "nameEn": "Football Clubs",
+   "cover": "clubs_1"
+  },
+  {
+   "id": "console",
+   "nameFa": "کنسول بازی",
+   "nameEn": "Console",
+   "cover": "console_1"
+  },
+  {
+   "id": "gaming",
+   "nameFa": "گیمینگ",
+   "nameEn": "Gaming",
+   "cover": "gaming_1"
+  },
+  {
+   "id": "blocks",
+   "nameFa": "دنیای مکعبی",
+   "nameEn": "Block World",
+   "cover": "blocks_1"
+  },
+  {
+   "id": "city",
+   "nameFa": "شهر نئونی",
+   "nameEn": "Neon City",
+   "cover": "city_1"
+  },
+  {
+   "id": "cars",
+   "nameFa": "خودرو",
+   "nameEn": "Cars",
+   "cover": "cars_1"
+  },
+  {
+   "id": "anime",
+   "nameFa": "انیمه",
+   "nameEn": "Anime",
+   "cover": "anime_1"
+  },
+  {
+   "id": "nature",
+   "nameFa": "طبیعت",
+   "nameEn": "Nature",
+   "cover": "nature_1"
+  },
+  {
+   "id": "amoled",
+   "nameFa": "امولد",
+   "nameEn": "AMOLED",
+   "cover": "amoled_1"
+  },
+  {
+   "id": "abstract",
+   "nameFa": "انتزاعی",
+   "nameEn": "Abstract",
+   "cover": "abstract_1"
+  },
+  {
+   "id": "minimal",
+   "nameFa": "مینیمال",
+   "nameEn": "Minimal",
+   "cover": "minimal_1"
+  }
+ ],
+ "wallpapers": [
+  {
+   "id": "seven_1",
+   "category": "seven",
+   "titleFa": "هفت بنفش",
+   "titleEn": "Violet Seven",
+   "tags": [
+    "فوتبال",
+    "football",
+    "7",
+    "هفت"
+   ],
+   "addedAt": "2026-09-01",
+   "popularity": 40,
+   "featured": true,
+   "amoled": true
+  },
+  {
+   "id": "seven_2",
+   "category": "seven",
+   "titleFa": "هفت آتشین",
+   "titleEn": "Crimson Seven",
+   "tags": [
+    "فوتبال",
+    "football",
+    "7",
+    "هفت"
+   ],
+   "addedAt": "2026-10-12",
+   "popularity": 77,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "seven_3",
+   "category": "seven",
+   "titleFa": "هفت یخی",
+   "titleEn": "Ice Seven",
+   "tags": [
+    "فوتبال",
+    "football",
+    "7",
+    "هفت"
+   ],
+   "addedAt": "2026-11-23",
+   "popularity": 54,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "ten_1",
+   "category": "ten",
+   "titleFa": "مدار آبی",
+   "titleEn": "Blue Orbit",
+   "tags": [
+    "فوتبال",
+    "football",
+    "10",
+    "ده"
+   ],
+   "addedAt": "2026-09-06",
+   "popularity": 91,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "ten_2",
+   "category": "ten",
+   "titleFa": "مدار بنفش",
+   "titleEn": "Purple Orbit",
+   "tags": [
+    "فوتبال",
+    "football",
+    "10",
+    "ده"
+   ],
+   "addedAt": "2026-10-17",
+   "popularity": 68,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "ten_3",
+   "category": "ten",
+   "titleFa": "مدار طلایی",
+   "titleEn": "Golden Orbit",
+   "tags": [
+    "فوتبال",
+    "football",
+    "10",
+    "ده"
+   ],
+   "addedAt": "2026-11-28",
+   "popularity": 45,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "royal_1",
+   "category": "royal",
+   "titleFa": "تاج مرمری",
+   "titleEn": "Ivory Crown",
+   "tags": [
+    "فوتبال",
+    "football",
+    "تاج",
+    "crown",
+    "طلایی",
+    "gold"
+   ],
+   "addedAt": "2026-09-11",
+   "popularity": 82,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "royal_2",
+   "category": "royal",
+   "titleFa": "تاج شب",
+   "titleEn": "Night Crown",
+   "tags": [
+    "فوتبال",
+    "football",
+    "تاج",
+    "crown",
+    "طلایی",
+    "gold"
+   ],
+   "addedAt": "2026-10-22",
+   "popularity": 59,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "royal_3",
+   "category": "royal",
+   "titleFa": "تاج ارغوانی",
+   "titleEn": "Purple Crown",
+   "tags": [
+    "فوتبال",
+    "football",
+    "تاج",
+    "crown",
+    "طلایی",
+    "gold"
+   ],
+   "addedAt": "2026-11-05",
+   "popularity": 96,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "football_1",
+   "category": "football",
+   "titleFa": "شب استادیوم",
+   "titleEn": "Stadium Night",
+   "tags": [
+    "توپ",
+    "ball",
+    "استادیوم",
+    "stadium"
+   ],
+   "addedAt": "2026-09-16",
+   "popularity": 73,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "football_2",
+   "category": "football",
+   "titleFa": "توپ نئونی",
+   "titleEn": "Neon Ball",
+   "tags": [
+    "توپ",
+    "ball",
+    "استادیوم",
+    "stadium"
+   ],
+   "addedAt": "2026-10-27",
+   "popularity": 50,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "football_3",
+   "category": "football",
+   "titleFa": "زمین نارنجی",
+   "titleEn": "Orange Pitch",
+   "tags": [
+    "توپ",
+    "ball",
+    "استادیوم",
+    "stadium"
+   ],
+   "addedAt": "2026-11-10",
+   "popularity": 87,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "clubs_1",
+   "category": "clubs",
+   "titleFa": "سپر بنفش",
+   "titleEn": "Violet Shield",
+   "tags": [
+    "فوتبال",
+    "football",
+    "سپر",
+    "shield"
+   ],
+   "addedAt": "2026-09-21",
+   "popularity": 64,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "clubs_2",
+   "category": "clubs",
+   "titleFa": "سپر آبی",
+   "titleEn": "Blue Shield",
+   "tags": [
+    "فوتبال",
+    "football",
+    "سپر",
+    "shield"
+   ],
+   "addedAt": "2026-10-04",
+   "popularity": 41,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "clubs_3",
+   "category": "clubs",
+   "titleFa": "سپر سرخ",
+   "titleEn": "Red Shield",
+   "tags": [
+    "فوتبال",
+    "football",
+    "سپر",
+    "shield"
+   ],
+   "addedAt": "2026-11-15",
+   "popularity": 78,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "console_1",
+   "category": "console",
+   "titleFa": "دستهٔ نیلی",
+   "titleEn": "Indigo Pad",
+   "tags": [
+    "دسته",
+    "controller",
+    "بازی",
+    "game"
+   ],
+   "addedAt": "2026-09-26",
+   "popularity": 55,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "console_2",
+   "category": "console",
+   "titleFa": "دستهٔ صورتی",
+   "titleEn": "Pink Pad",
+   "tags": [
+    "دسته",
+    "controller",
+    "بازی",
+    "game"
+   ],
+   "addedAt": "2026-10-09",
+   "popularity": 92,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "console_3",
+   "category": "console",
+   "titleFa": "دستهٔ سبز",
+   "titleEn": "Green Pad",
+   "tags": [
+    "دسته",
+    "controller",
+    "بازی",
+    "game"
+   ],
+   "addedAt": "2026-11-20",
+   "popularity": 69,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "gaming_1",
+   "category": "gaming",
+   "titleFa": "هستهٔ انرژی",
+   "titleEn": "Power Core",
+   "tags": [
+    "گیمر",
+    "gamer",
+    "مدار",
+    "circuit"
+   ],
+   "addedAt": "2026-09-03",
+   "popularity": 46,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "gaming_2",
+   "category": "gaming",
+   "titleFa": "پخش",
+   "titleEn": "Press Play",
+   "tags": [
+    "گیمر",
+    "gamer",
+    "مدار",
+    "circuit"
+   ],
+   "addedAt": "2026-10-14",
+   "popularity": 83,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "gaming_3",
+   "category": "gaming",
+   "titleFa": "صاعقه",
+   "titleEn": "Overdrive",
+   "tags": [
+    "گیمر",
+    "gamer",
+    "مدار",
+    "circuit"
+   ],
+   "addedAt": "2026-11-25",
+   "popularity": 60,
+   "featured": true,
+   "amoled": true
+  },
+  {
+   "id": "blocks_1",
+   "category": "blocks",
+   "titleFa": "غروب مکعبی",
+   "titleEn": "Block Sunset",
+   "tags": [
+    "مکعب",
+    "cube",
+    "پیکسل",
+    "voxel"
+   ],
+   "addedAt": "2026-09-08",
+   "popularity": 97,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "blocks_2",
+   "category": "blocks",
+   "titleFa": "شب مکعبی",
+   "titleEn": "Block Night",
+   "tags": [
+    "مکعب",
+    "cube",
+    "پیکسل",
+    "voxel"
+   ],
+   "addedAt": "2026-10-19",
+   "popularity": 74,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "blocks_3",
+   "category": "blocks",
+   "titleFa": "روز مکعبی",
+   "titleEn": "Block Day",
+   "tags": [
+    "مکعب",
+    "cube",
+    "پیکسل",
+    "voxel"
+   ],
+   "addedAt": "2026-11-02",
+   "popularity": 51,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "city_1",
+   "category": "city",
+   "titleFa": "غروب ساحلی",
+   "titleEn": "Beach Dusk",
+   "tags": [
+    "شهر",
+    "city",
+    "غروب",
+    "sunset"
+   ],
+   "addedAt": "2026-09-13",
+   "popularity": 88,
+   "featured": true,
+   "amoled": true
+  },
+  {
+   "id": "city_2",
+   "category": "city",
+   "titleFa": "نیمه‌شب",
+   "titleEn": "Midnight",
+   "tags": [
+    "شهر",
+    "city",
+    "غروب",
+    "sunset"
+   ],
+   "addedAt": "2026-10-24",
+   "popularity": 65,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "city_3",
+   "category": "city",
+   "titleFa": "طلوع شهر",
+   "titleEn": "City Dawn",
+   "tags": [
+    "شهر",
+    "city",
+    "غروب",
+    "sunset"
+   ],
+   "addedAt": "2026-11-07",
+   "popularity": 42,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "cars_1",
+   "category": "cars",
+   "titleFa": "شتاب بنفش",
+   "titleEn": "Purple Rush",
+   "tags": [
+    "ماشین",
+    "car",
+    "سرعت",
+    "speed"
+   ],
+   "addedAt": "2026-09-18",
+   "popularity": 79,
+   "featured": true,
+   "amoled": true
+  },
+  {
+   "id": "cars_2",
+   "category": "cars",
+   "titleFa": "شتاب برقی",
+   "titleEn": "Electric Rush",
+   "tags": [
+    "ماشین",
+    "car",
+    "سرعت",
+    "speed"
+   ],
+   "addedAt": "2026-10-01",
+   "popularity": 56,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "cars_3",
+   "category": "cars",
+   "titleFa": "شتاب سرخ",
+   "titleEn": "Red Rush",
+   "tags": [
+    "ماشین",
+    "car",
+    "سرعت",
+    "speed"
+   ],
+   "addedAt": "2026-11-12",
+   "popularity": 93,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "anime_1",
+   "category": "anime",
+   "titleFa": "شب شکوفه",
+   "titleEn": "Sakura Night",
+   "tags": [
+    "ماه",
+    "moon",
+    "شکوفه",
+    "sakura"
+   ],
+   "addedAt": "2026-09-23",
+   "popularity": 70,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "anime_2",
+   "category": "anime",
+   "titleFa": "ماه آبی",
+   "titleEn": "Blue Moon",
+   "tags": [
+    "ماه",
+    "moon",
+    "شکوفه",
+    "sakura"
+   ],
+   "addedAt": "2026-10-06",
+   "popularity": 47,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "anime_3",
+   "category": "anime",
+   "titleFa": "غروب گلگون",
+   "titleEn": "Rose Dusk",
+   "tags": [
+    "ماه",
+    "moon",
+    "شکوفه",
+    "sakura"
+   ],
+   "addedAt": "2026-11-17",
+   "popularity": 84,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "nature_1",
+   "category": "nature",
+   "titleFa": "کوهستان ارغوانی",
+   "titleEn": "Violet Peaks",
+   "tags": [
+    "کوه",
+    "mountain",
+    "جنگل",
+    "forest"
+   ],
+   "addedAt": "2026-09-28",
+   "popularity": 61,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "nature_2",
+   "category": "nature",
+   "titleFa": "شفق قطبی",
+   "titleEn": "Aurora",
+   "tags": [
+    "کوه",
+    "mountain",
+    "جنگل",
+    "forest"
+   ],
+   "addedAt": "2026-10-11",
+   "popularity": 98,
+   "featured": true,
+   "amoled": false
+  },
+  {
+   "id": "nature_3",
+   "category": "nature",
+   "titleFa": "صبح کوهستان",
+   "titleEn": "Misty Morning",
+   "tags": [
+    "کوه",
+    "mountain",
+    "جنگل",
+    "forest"
+   ],
+   "addedAt": "2026-11-22",
+   "popularity": 75,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "amoled_1",
+   "category": "amoled",
+   "titleFa": "حلقه‌ها",
+   "titleEn": "Rings",
+   "tags": [
+    "مشکی",
+    "black",
+    "تاریک",
+    "dark"
+   ],
+   "addedAt": "2026-09-05",
+   "popularity": 52,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "amoled_2",
+   "category": "amoled",
+   "titleFa": "موج",
+   "titleEn": "Wave",
+   "tags": [
+    "مشکی",
+    "black",
+    "تاریک",
+    "dark"
+   ],
+   "addedAt": "2026-10-16",
+   "popularity": 89,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "amoled_3",
+   "category": "amoled",
+   "titleFa": "مدار",
+   "titleEn": "Loop",
+   "tags": [
+    "مشکی",
+    "black",
+    "تاریک",
+    "dark"
+   ],
+   "addedAt": "2026-11-27",
+   "popularity": 66,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "abstract_1",
+   "category": "abstract",
+   "titleFa": "ابریشم نئون",
+   "titleEn": "Neon Silk",
+   "tags": [
+    "رنگ",
+    "color",
+    "موج",
+    "wave"
+   ],
+   "addedAt": "2026-09-10",
+   "popularity": 43,
+   "featured": true,
+   "amoled": false
+  },
+  {
+   "id": "abstract_2",
+   "category": "abstract",
+   "titleFa": "اقیانوس برقی",
+   "titleEn": "Electric Ocean",
+   "tags": [
+    "رنگ",
+    "color",
+    "موج",
+    "wave"
+   ],
+   "addedAt": "2026-10-21",
+   "popularity": 80,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "abstract_3",
+   "category": "abstract",
+   "titleFa": "شعله",
+   "titleEn": "Flare",
+   "tags": [
+    "رنگ",
+    "color",
+    "موج",
+    "wave"
+   ],
+   "addedAt": "2026-11-04",
+   "popularity": 57,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "minimal_1",
+   "category": "minimal",
+   "titleFa": "غروب ساده",
+   "titleEn": "Simple Sunset",
+   "tags": [
+    "ساده",
+    "simple",
+    "هندسی",
+    "geometry"
+   ],
+   "addedAt": "2026-09-15",
+   "popularity": 94,
+   "featured": false,
+   "amoled": true
+  },
+  {
+   "id": "minimal_2",
+   "category": "minimal",
+   "titleFa": "طاق",
+   "titleEn": "Arch",
+   "tags": [
+    "ساده",
+    "simple",
+    "هندسی",
+    "geometry"
+   ],
+   "addedAt": "2026-10-26",
+   "popularity": 71,
+   "featured": false,
+   "amoled": false
+  },
+  {
+   "id": "minimal_3",
+   "category": "minimal",
+   "titleFa": "قله",
+   "titleEn": "Summit",
+   "tags": [
+    "ساده",
+    "simple",
+    "هندسی",
+    "geometry"
+   ],
+   "addedAt": "2026-11-09",
+   "popularity": 48,
+   "featured": false,
+   "amoled": true
+  }
+ ]
+}
